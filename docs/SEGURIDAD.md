@@ -34,6 +34,17 @@ compatible, `backup_bd` usará `pg_dump` automáticamente.
 - La tarea de Windows se ejecuta con el usuario actual. Para un servidor
   desatendido debe crearse con una cuenta de servicio.
 
+### Copia fuera del equipo (recomendado)
+
+La copia local no protege ante robo, falla del disco o pérdida de la PC.
+Implemente una copia cifrada en una cuenta de nube distinta con rclone:
+
+- Guía completa: [`RESPALDO_NUBE.md`](RESPALDO_NUBE.md).
+- `scripts/backup_offsite.ps1` genera, verifica y sube el respaldo.
+- `scripts/programar_backup_offsite.ps1` registra la tarea diaria.
+- Use cifrado `crypt`: sin la contraseña y la sal no se puede recuperar.
+- Pruebe la restauración cada 3 meses.
+
 ## Registro de accesos
 
 Cada evento se guarda en la tabla `registros_acceso`:

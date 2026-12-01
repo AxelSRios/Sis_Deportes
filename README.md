@@ -46,6 +46,7 @@ capturas de pantalla.
 
 - Respaldos automáticos, verificación de restauración y tarea programada:
   `docs/SEGURIDAD.md`.
+- Copia cifrada fuera del equipo (nube): `docs/RESPALDO_NUBE.md`.
 - Registro de inicios, cierres e intentos fallidos: `/accesos/` (Administración).
 - Pruebas: `.\.venv\Scripts\python.exe manage.py test core`.
 
