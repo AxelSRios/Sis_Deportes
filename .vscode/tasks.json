@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Abrir manual de usuario (PDF)",
+      "type": "shell",
+      "command": "echo",
+      "windows": {
+        "command": "powershell",
+        "args": [
+          "-NoProfile",
+          "-Command",
+          "Start-Process -FilePath '${workspaceFolder}\\Manual_de_Usuario_AFO.pdf'"
+        ]
+      },
+      "linux": {
+        "command": "xdg-open",
+        "args": ["${workspaceFolder}/Manual_de_Usuario_AFO.pdf"]
+      },
+      "osx": {
+        "command": "open",
+        "args": ["${workspaceFolder}/Manual_de_Usuario_AFO.pdf"]
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "panel": "dedicated",
+        "close": true
+      }
+    }
+  ]
+}

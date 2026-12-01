@@ -15,6 +15,14 @@ También disponible en PDF y LaTeX:
 - [`docs/MANUAL_USUARIO.pdf`](docs/MANUAL_USUARIO.pdf)
 - [`docs/MANUAL_USUARIO.tex`](docs/MANUAL_USUARIO.tex)
 
+### Abrir el manual desde Visual Studio Code
+
+1. Abra la carpeta del proyecto en VS Code.
+2. Instale la extensión recomendada **vscode-pdf** (VS Code la sugiere al abrir el proyecto).
+3. Abra `Manual_de_Usuario_AFO.pdf` desde el explorador o ejecute
+   `Ctrl+Shift+P` → **Tasks: Run Task** → **Abrir manual de usuario (PDF)**.
+4. También puede leer la versión Markdown: abra `docs/MANUAL_USUARIO.md` y presione `Ctrl+Shift+V`.
+
 ## Configuración local
 
 ```powershell
